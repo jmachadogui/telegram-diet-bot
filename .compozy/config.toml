@@ -1,0 +1,15 @@
+[defaults]
+ide = "codex"
+reasoning_effort = "high"
+auto_commit = false
+
+[tasks]
+types = ["backend", "infra", "docs", "test", "bugfix", "refactor", "chore"]
+
+[tasks.run]
+include_completed = false
+recursive = false
+
+[fix_reviews]
+concurrent = 1
+batch_size = 2
